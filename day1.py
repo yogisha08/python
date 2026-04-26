@@ -30,5 +30,8 @@ print(type(a))
 a = 2+5j
 print(type(a))
 
-a= NONE
+a= "NONE"
+print(type(a))
+
+a="i live in kirtipur"
 print(type(a))
