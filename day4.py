@@ -1,4 +1,14 @@
+a=input("Enter a number")
+b=input("Enter second number")
+print(float(a)+float(b))
 
+print("user enter",a)
+
+a=12
+print(type(a))
+
+a="12"
+print(str(a))
 
 #print("--------------List-------")
 
